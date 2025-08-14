@@ -1,6 +1,5 @@
 import { FC, useCallback, useEffect, useRef, useState } from "react";
 import style from "./style.module.scss";
-import map from "lodash/map";
 import { Message } from "../Message";
 import { PanelSendMessage } from "../PanelSendMessage";
 import { Socket } from "socket.io-client";

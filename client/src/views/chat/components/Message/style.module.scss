@@ -1,19 +1,31 @@
-.message{
+.message {
     display: grid;
     grid-template-rows: 40px auto;
     padding: 20px;
     background-color: white;
     border-radius: 5px;
-    max-width: 500px;
-    &__infoBlock{
+    width: 500px;
+
+    &_right {
+        align-self: end;
+        margin-right: 20px;
+    }
+
+    &_chatBot{
+        background-color: rgb(175, 211, 243);
+    }
+
+    &__infoBlock {
         display: flex;
         justify-content: space-between;
         gap: 20px;
     }
-    &__info{
+
+    &__info {
         font-size: 10px;
     }
-    &__text{
+
+    &__text {
         font-size: 15px;
 
     }

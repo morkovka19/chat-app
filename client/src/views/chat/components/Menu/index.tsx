@@ -7,10 +7,10 @@ import { IUserServer } from "../..";
 
 interface IMenuProps {
   users: Array<IUserServer>;
+  onLeave: () => void;
 }
 
-export const Menu: FC<IMenuProps> = ({ users }) => {
-    console.log(users)
+export const Menu: FC<IMenuProps> = ({ users, onLeave }) => {
   const { room } = useUserStore();
   return (
     <div className={style.menu}>
@@ -30,7 +30,7 @@ export const Menu: FC<IMenuProps> = ({ users }) => {
         </ul>
       </div>
 
-      <Button className={style.menu__button}>Leave</Button>
+      <Button className={style.menu__button} onClick={onLeave}>Leave</Button>
     </div>
   );
 };

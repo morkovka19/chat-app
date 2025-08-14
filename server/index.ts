@@ -52,7 +52,6 @@ io.on('connection', (socket) => {
         const roomMessages = await Message.find({ room })
             .sort({ createdAt: 1 })
             .limit(100);
-console.log(roomMessages)
         socket.emit('message_history', roomMessages);
 
         socket.emit('receive_message', {
